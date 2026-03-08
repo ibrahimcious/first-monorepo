@@ -1,0 +1,26 @@
+{
+	"name": "first-monorepo",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"pnpm": {
+		"onlyBuiltDependencies": [
+			"better-sqlite3"
+		]
+	},
+	"scripts": {
+		"dev": "pnpm --parallel --filter=api --filter=platform --filter=@devscale/ui dev",
+		"lint": "pnpx @biomejs/biome check",
+		"lint:fix": "pnpx @biomejs/biome check --write --unsafe"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"packageManager": "pnpm@10.29.3",
+	"dependencies": {
+		"dotenv-cli": "^11.0.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.4.6"
+	}
+}
